@@ -1,0 +1,9 @@
+{
+  "name": "@michalpuchala/randomid-generator",
+  "version": "1.0.1",
+  "main": "index.js",
+  "license": "MIT",
+  "dependencies": {
+    "@michalpuchala/randomid-generator": "^1.0.1"
+  }
+}
